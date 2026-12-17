@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Through the Little Prince's Eyes</title>
+
+  <!-- A soft, bookish font (falls back to Georgia if you are offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. The sky: a gradient + twinkling stars, drawn by game.js -->
+  <canvas id="sky"></canvas>
+
+  <!-- 2. The rose meter, stars earned and sound button (top-right corner) -->
+  <div id="hud"></div>
+
+  <!-- 3. Every scene of the game is drawn inside this box -->
+  <div id="app"></div>
+
+  <script src="game.js"></script>
+</body>
+</html>
